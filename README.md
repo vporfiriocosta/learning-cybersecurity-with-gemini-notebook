@@ -1,5 +1,6 @@
 # learning-cybersecurity-with-gemini-notebook
 Base de conhecimento dedicada a estudos aprofundados em Cibersegurança e um roteiro completo para se tornar um profissional de segurança da informação.  
+COLABORADORES: Vinicius Porfirio Costa (vporfiriocosta)  
 Escolhi o tema de cybersecurity pois é uma área que me interesso para trabalhar no futuro, visto que é uma área com prospecto de crescimento e salários altos. Visando isso, criei um Gemini Notebook para me auxiliar na jornada de me inserir na área.
 
 Links usados para alimentar o Notebook:
