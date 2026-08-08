@@ -1,5 +1,5 @@
 # learning-cybersecurity-with-gemini-notebook
-A comprehensive notebook exploring advanced Cybersecurity concepts and a career guide for aspiring professionals.
+Base de conhecimento dedicada a estudos aprofundados em Cibersegurança e um roteiro completo para se tornar um profissional de segurança da informação.  
 Escolhi o tema de cybersecurity pois é uma área que me interesso para trabalhar no futuro, visto que é uma área com prospecto de crescimento e salários altos. Visando isso, criei um Gemini Notebook para me auxiliar na jornada de me inserir na área.
 
 Links usados para alimentar o Notebook:
@@ -29,5 +29,5 @@ https://www.ibm.com/br-pt/think/topics/threat-management
 
 https://www.ibm.com/br-pt/think/topics/managed-security-service-provider
 
-Prompt para o DeepSeek do GeminiNotebook achar novas fontes:
+Prompt para o DeepSeek do GeminiNotebook achar novas fontes:  
 "Como se tornar um profissional altamente requisitado na área de Cibersegurança"
